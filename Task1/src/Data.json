@@ -1,0 +1,19 @@
+{
+    "products":[
+        {
+            "name":"shirt",
+            "price":"900",
+            "description":"this is a shirt looking very beautiful"
+        },
+         {
+            "name":"kurthi",
+            "price":"1900",
+            "description":"this is a kurthi looking very beautiful"
+        },
+         {
+            "name":"saree",
+            "price":"9000",
+            "description":"this is a saree looking very beautiful"
+        }
+    ]
+}
